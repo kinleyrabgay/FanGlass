@@ -12,7 +12,9 @@
 ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-only-555)
 [![Pull requests welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
-[Features](#features) · [Install](#install) · [FAQ](#faq) · [Safety](#safety) · [Contributing](#contributing)
+[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [FAQ](#faq) · [Safety](#safety) · [Contributing](#contributing)
+
+<img src="docs/screenshots/fans.png" alt="FanGlass window with two fans at about 3,000 RPM, a 55 degree chip temperature, preset buttons and a temperature graph" width="640">
 
 </div>
 
@@ -29,6 +31,16 @@
 
 > [!WARNING]
 > FanGlass changes how your Mac is cooled, using undocumented Apple interfaces. Use it at your own risk.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/screenshots/menu-bar.png" alt="Menu bar panel with temperature, fan speeds and preset buttons"><br><b>Menu bar</b></td>
+    <td align="center" width="33%"><img src="docs/screenshots/presets.png" alt="Presets page with a list of presets and the selected preset"><br><b>Presets</b></td>
+    <td align="center" width="33%"><img src="docs/screenshots/settings.png" alt="Settings page with launch, menu bar and helper options"><br><b>Settings</b></td>
+  </tr>
+</table>
 
 ## Compatibility
 
