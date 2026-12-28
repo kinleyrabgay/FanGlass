@@ -14,7 +14,7 @@
 
 [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [FAQ](#faq) · [Safety](#safety) · [Contributing](#contributing)
 
-<img src="docs/screenshots/fans.png" alt="FanGlass window with two fans at about 6,800 RPM, a 60 degree chip temperature, preset buttons and a temperature graph" width="640">
+<img src="docs/screenshots/fans.png" alt="FanGlass window with two fans at about 3,000 RPM, a 55 degree chip temperature, preset buttons and a temperature graph" width="640">
 
 </div>
 
